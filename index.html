@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Estoque</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#084298;
+            padding:15px;
+            display:flex;
+            justify-content:center;
+            gap:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#ffd43b;
+        }
+
+        main{
+            max-width:900px;
+            margin:40px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,.2);
+        }
+
+        h2{
+            color:#0d6efd;
+            margin-bottom:20px;
+        }
+
+        p{
+            margin-bottom:15px;
+            line-height:1.6;
+        }
+
+        ul{
+            margin-left:25px;
+            margin-top:15px;
+        }
+
+        li{
+            margin-bottom:10px;
+        }
+
+        .botoes{
+            margin-top:35px;
+            display:flex;
+            justify-content:center;
+            gap:20px;
+        }
+
+        .btn{
+            background:#198754;
+            color:white;
+            text-decoration:none;
+            padding:12px 25px;
+            border-radius:8px;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#157347;
+        }
+
+        footer{
+            margin-top:40px;
+            text-align:center;
+            padding:20px;
+            background:#0d6efd;
+            color:white;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+
+    <h1>📦 Sistema de Controle de Estoque</h1>
+
+</header>
+
+<nav>
+
+    <a href="index.html">Página Inicial</a>
+    <a href="cadastro.html">Cadastro</a>
+    <a href="movimentacao.html">Movimentação</a>
+
+</nav>
+
+<main>
+
+    <h2>Bem-vindo!</h2>
+
+    <p>
+        Este sistema foi desenvolvido utilizando apenas HTML, CSS e JavaScript
+        para auxiliar no controle básico de estoque.
+    </p>
+
+    <p>Com ele você poderá:</p>
+
+    <ul>
+        <li>✔ Cadastrar produtos</li>
+        <li>✔ Registrar entrada de produtos</li>
+        <li>✔ Registrar saída de produtos</li>
+        <li>✔ Navegar entre as páginas do sistema</li>
+    </ul>
+
+    <div class="botoes">
+
+        <a href="cadastro.html" class="btn">Cadastrar Produto</a>
+
+        <a href="movimentacao.html" class="btn">Movimentação</a>
+
+    </div>
+
+</main>
+
+<footer>
+
+    <p>Controle de Estoque &copy; 2026</p>
+
+</footer>
+
+</body>
+</html>
